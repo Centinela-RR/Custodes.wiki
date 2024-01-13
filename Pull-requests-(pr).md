@@ -1,5 +1,5 @@
 **Tenemos que seguir un orden lineal, para evitar tener pedos en el futuro.**
-
+Esto debería de ser obsoleto, una vez que GitHub Actions decida funcionar :^)
 ## Explicación
 Cualquier modificación en las ramas más inferiores debe subir con una pull request a las ramas superiores cuando haya suficientes cambios a ella, los cuales serán listados junto a su rama a continuación.
 He aquí el orden de prioridades, donde la rama superior es la más importante que no se debe modificar hasta que todo esté funcional y verificado, y la rama inferior es donde se hacen pruebas y toda la cosa
@@ -44,3 +44,16 @@ He aquí el orden de prioridades, donde la rama superior es la más importante q
   - Rama para jugar y experimentar con herramientas de desarrollo
   - Esta rama no se enlaza con ninguna, pero toma información de 'logos'
   - Esta rama **NO DEBE HACER pr A NINGUNA OTRA RAMA**
+
+***
+
+## Cómo hago una pr?
+- Hay que asegurarse que GitHub Desktop se vea así:
+<img width="955" alt="GitHub Desktop Fetch Origin" src="https://github.com/Centinela-RR/Custodes/assets/152040336/25b4c5ee-c51d-49b0-979e-16015dc1e66b">
+
+  - En la parte superior de la imagen, se ve que dice Fetch Origin, tiene que verse el botón así. Si dice "pull" o algo, hacerlo, hasta que quede igual que en la imagen.
+- Hacer click en Create Pull Request, el botón azul, como se muestra en la imagen a continuación
+<img width="955" alt="GitHub Desktop Pull Request" src="https://github.com/Centinela-RR/Custodes/assets/152040336/6be1750f-9c04-443e-8a77-33806cd7ece9">
+
+- Tomando como ejemplo que se hicieron cambios en la rama de "logos" y se quieren subir los cambios a la rama "app-prealpha", se debería ver así
+<img width="1363" alt="GitHub able to merge" src="https://github.com/Centinela-RR/Custodes/assets/152040336/0eb8de44-b646-45e3-aba3-a38d24bc5aee">
