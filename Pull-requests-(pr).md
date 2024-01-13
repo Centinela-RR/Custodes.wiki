@@ -1,5 +1,6 @@
-# Tenemos que seguir un orden lineal, para evitar tener pedos en el futuro.
+**Tenemos que seguir un orden lineal, para evitar tener pedos en el futuro.**
 
+## Explicación
 Cualquier modificación en las ramas más inferiores debe subir con una pull request a las ramas superiores cuando haya suficientes cambios a ella, los cuales serán listados junto a su rama a continuación.
 He aquí el orden de prioridades, donde la rama superior es la más importante que no se debe modificar hasta que todo esté funcional y verificado, y la rama inferior es donde se hacen pruebas y toda la cosa
 
