@@ -1,4 +1,4 @@
-# Instalar
+## Instalar
 1. Descargar [GitHub Desktop](https://central.github.com/deployments/desktop/desktop/latest/win32) para escritorio
 2. Instalarlo
 3. Iniciar sesión dentro de la aplicación, en Archivo -> Opciones
@@ -10,7 +10,7 @@
 
 ***
 
-# Clonar un repositorio
+## Clonar un repositorio
 1. En el menú Archivo, haga clic en Clonar repositorio.
 <img src="https://docs.github.com/assets/cb-10973/images/help/desktop/clone-file-menu-windows.png" alt="Captura de pantalla de la barra de menú &quot;GitHub Desktop&quot; en Windows. El menú desplegable &quot;Archivo&quot; está desplegado, y la opción &quot;Clonar repositorio&quot; está resaltada con un contorno naranja.">
 
@@ -24,3 +24,11 @@
 <img src="https://docs.github.com/assets/cb-29406/images/help/desktop/clone-choose-button-mac.png" alt="Captura de pantalla de la ventana &quot;Clonar un repositorio&quot;. Un botón, etiquetado &quot;Elegir&quot;, está resaltado con un contorno naranja." width='658'>
 
 5. En la parte inferior de la ventana "Clonar un repositorio", haz clic en Clonar.
+
+***
+
+## Cambio de ramas
+1. En la barra de repositorios, haga clic en Rama actual (Current Branch) y, a continuación, en la rama a la que desea cambiar. Cabe recordar que trabajamos una jerarquía, la cual se puede ver en otra página de la wiki, [aquí](https://github.com/Centinela-RR/Custodes/wiki/Pull-requests-(pr)#ramas-y-orden-de-prioridad)
+<img src="https://docs.github.com/assets/cb-38142/images/help/desktop/select-branch-from-dropdown.png" alt="Captura de pantalla de la vista desplegable &quot;Rama actual&quot;. En &quot;Ramas recientes&quot;, una rama, llamada &quot;mi-característica&quot;, aparece resaltada con un contorno naranja.">
+
+2. Si ha guardado cambios no comprometidos, en la ventana "Cambiar de rama", seleccione Dejar mis cambios en la RAMA ACTUAL o Traer mis cambios a la RAMA NUEVA y, a continuación, haga clic en Cambiar de rama.
