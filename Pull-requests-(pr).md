@@ -6,7 +6,7 @@ He aquí el orden de prioridades, donde la rama superior es la más importante q
 
 ***
 
-## Orden
+## Ramas y orden de prioridad
 ### - main 
   - Rama más importante, **no modificar** a no ser que todo esté comprobado funcional y correcto.
 ### - app-beta
