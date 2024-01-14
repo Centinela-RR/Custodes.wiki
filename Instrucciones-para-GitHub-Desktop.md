@@ -10,7 +10,7 @@
 
 ***
 
-# Clonar una repo
+# Clonar un repositorio
 1. En el menú Archivo, haga clic en Clonar repositorio.
 <img src="https://docs.github.com/assets/cb-10973/images/help/desktop/clone-file-menu-windows.png" alt="Captura de pantalla de la barra de menú &quot;GitHub Desktop&quot; en Windows. El menú desplegable &quot;Archivo&quot; está desplegado, y la opción &quot;Clonar repositorio&quot; está resaltada con un contorno naranja.">
 
